@@ -1,0 +1,12 @@
+{
+  "name": "w2-mockup-tests",
+  "private": true,
+  "description": "End-to-end and accessibility tests for the W-2 mobile mockup",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.0",
+    "playwright-core": "^1.49.0"
+  }
+}
